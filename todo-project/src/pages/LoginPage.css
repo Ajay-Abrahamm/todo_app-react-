@@ -1,0 +1,89 @@
+/* Page background */
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Card */
+.card-container {
+  width: 360px;
+  margin: 120px auto;
+  padding: 30px 25px;
+  background: rgba(30, 30, 30, 0.95);
+  color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+}
+
+/* Title */
+.card-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+/* Form layout */
+.card-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Inputs */
+.card-container input {
+  margin-bottom: 14px;
+  padding: 12px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: #2c2c2c;
+  color: white;
+}
+
+.card-container input::placeholder {
+  color: #aaa;
+}
+
+/* Error text */
+.error {
+  color: #ff6b6b;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+/* Button */
+.btn {
+  margin-top: 10px;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 8px;
+  border: none;
+  background: #4caf50;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #43a047;
+}
+
+.btn:disabled {
+  background: #777;
+  cursor: not-allowed;
+}
+
+/* Link */
+.card-container a {
+  display: block;
+  margin-top: 15px;
+  text-align: center;
+  color: #81c784;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.card-container a:hover {
+  text-decoration: underline;
+}

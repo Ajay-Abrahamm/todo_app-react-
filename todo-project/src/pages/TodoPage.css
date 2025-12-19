@@ -1,0 +1,180 @@
+/* Page container */
+.todo-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #1e1e1e;
+  color: #f1f1f1;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Header */
+.todo-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+/* Logout button */
+.logout-btn {
+  float: right;
+  margin-top: -50px;
+  background: #ff4d4d;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #e60000;
+}
+
+/* Input area */
+.input-area {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-area input,
+.input-area textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.input-area textarea {
+  resize: vertical;
+  min-height: 70px;
+}
+
+/* Add / Edit buttons */
+.edit-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.edit-buttons button {
+  background: #4caf50;
+  border: none;
+  padding: 10px 14px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.edit-buttons button:hover {
+  background: #43a047;
+}
+
+.edit-buttons button:last-child {
+  background: #757575;
+}
+
+.edit-buttons button:last-child:hover {
+  background: #616161;
+}
+
+/* Filter section */
+.filter-container {
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.filter-container select {
+  padding: 6px;
+  border-radius: 6px;
+  border: none;
+}
+
+/* Table */
+.task-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.task-table th,
+.task-table td {
+  padding: 12px;
+  text-align: left;
+}
+
+.task-table th {
+  background: #2c2c2c;
+}
+
+.task-table tr:nth-child(even) {
+  background: #252525;
+}
+
+/* Status rows */
+.completed-row {
+  background: #1b5e20 !important;
+  text-decoration: line-through;
+  opacity: 0.8;
+}
+
+.pending-row {
+  background: #263238 !important;
+}
+
+/* Icon buttons */
+.icon-button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+  margin-right: 8px;
+}
+
+.icon-button.delete {
+  color: #ff5252;
+}
+
+.icon-button.edit {
+  color: #4fc3f7;
+}
+
+.icon-button:hover {
+  transform: scale(1.1);
+}
+
+/* Checkbox */
+input[type="checkbox"] {
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+/* Error & loading */
+.todo-container p {
+  margin-top: 10px;
+}
+
+.todo-container p.error {
+  color: #ff6b6b;
+}
+
+.todo-container p.loading {
+  color: #90caf9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .task-table {
+    font-size: 13px;
+  }
+
+  .logout-btn {
+    float: none;
+    margin: 10px 0;
+  }
+}
